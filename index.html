@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportWear</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Orbitron', sans-serif;
+            background-color: #000;
+            color: #00ff88;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            border-bottom: 1px solid #00ff88;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        nav a {
+            color: #00ff88;
+            margin-left: 20px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00ffaa;
+        }
+
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 60px;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin: 20px 0;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            border: 2px solid #00ff88;
+            background: transparent;
+            color: #00ff88;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #00ff88;
+            color: #000;
+        }
+
+        .products {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .products h3 {
+            margin-bottom: 30px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            border: 1px solid #00ff88;
+            padding: 20px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            background: #001a11;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #00ff88;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>SportWear</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>SPORTWEAR</h2>
+    <p>Train Hard. Look Sharp.</p>
+    <button class="btn">Shop Now</button>
+</section>
+
+<section class="products">
+    <h3>Featured Gear</h3>
+    <div class="grid">
+        <div class="card">
+            <h4>Performance Tee</h4>
+            <p>$29.99</p>
+        </div>
+        <div class="card">
+            <h4>Running Shorts</h4>
+            <p>$24.99</p>
+        </div>
+        <div class="card">
+            <h4>Training Hoodie</h4>
+            <p>$49.99</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 SportWear. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
